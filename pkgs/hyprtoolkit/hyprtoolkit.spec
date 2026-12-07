@@ -3,7 +3,7 @@
 %define debug_package %{nil}
 
 Name:           hyprtoolkit
-Version:        0.7.0
+Version:        0.8.0
 Release:        1%{?dist}
 Summary:        A modern C++ Wayland-native GUI toolkit
 
